@@ -7,4 +7,4 @@ Welcome to the demo wiki!
    Class to instatiate. 
 4. use the factory to get an object by passing an information 
 
-# How to implement the **Builder design pattern **
+# How to implement the  **Builder design pattern **
