@@ -11,4 +11,5 @@ it helps you configure how the jobs will be procesed(synchronously other asynchr
 > - JOBPARAMETER: Thy are data you want to process or refenrence(database id, list of db id, url , path to a file )\
 that means you can execute your job parameterised 
 
-> Annotation 
+> Annotation: Helps to add piece of information(metadata) that will check and add during the compile time \
+annotation helps the Framework to understand what to do with your code 
