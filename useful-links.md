@@ -6,3 +6,5 @@
 >> - https://www.vogella.com/tutorials/DesignPatternBuilder/article.html
 >> - https://www.jetbrains.com/help/idea/replace-constructor-with-builder.html#replace_constructorBuilder_example
 >> - https://medium.com/geekculture/overview-of-factory-method-design-pattern-d3a6fe908ea4
+
+* Annotation in java : https://www.youtube.com/watch?v=lA1n_HBrFwY
