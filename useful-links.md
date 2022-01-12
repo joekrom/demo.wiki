@@ -24,3 +24,8 @@ Reflection is an API which is used to examine or modify the behavior of methods,
 >>> 1. Class The getClass() method is used to get the name of the class to which an object belongs.
 >>> 2. Constructors The getConstructors() method is used to get the public constructors of the class to which an object belongs.
 >>> 3. Methods The getMethods() method is used to get the public methods of the class to which an objects belongs.
+
+
+
+
+
