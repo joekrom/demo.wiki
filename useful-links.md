@@ -12,6 +12,7 @@ Annotations can be used in classes, methods , fields/variables, they are used to
 and that are checked and executed during compilation time.
 >> - https://www.youtube.com/watch?v=lA1n_HBrFwY
 >> - https://www.youtube.com/watch?v=JV0atjBcUv4
+>> - @Autowired, @Component and @Qualifier easy explanation : https://www.youtube.com/watch?v=K43qyHJXmWI&list=PLsyeobzWxl7oA8QOlMtQsRT_I7Rx2hoX4&index=4
 
 * ## Reflection in java
 Reflection is an API which is used to examine or modify the behavior of methods, classes, interfaces at runtime.
@@ -34,5 +35,7 @@ useful links :https://www.youtube.com/watch?v=Eqi-hYX50M  .\
 the **@Autowired** annotation inform the Framework that the spring container service wil connect the object with a component.
 DI is also really important for testing purpose because when testin a Class , we will be able to test only our class \
 and not the object used within our class.
+
+
 
 
