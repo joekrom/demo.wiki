@@ -1,6 +1,7 @@
 * var keyword in java : https://www.geeksforgeeks.org/var-keyword-in-java/
 * markdown syntax help  : https://www.markdownguide.org/basic-syntax/
 * spring batch, xml , xslt : https://examples.javacodegeeks.com/core-java/xml/xpath/xpath-xslt-tutorial/
+* XSLT Component : https://access.redhat.com/documentation/en-us/red_hat_fuse/7.1/html/apache_camel_component_reference/xslt-component
 
 * ## Java builder Pattern
 >> - https://www.youtube.com/watch?v=0Ptcaxyne3s
